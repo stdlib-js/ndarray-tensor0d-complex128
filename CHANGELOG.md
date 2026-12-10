@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-21)
+## Unreleased (2026-12-10)
 
 <section class="features">
 
@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`a662fdb`](https://github.com/stdlib-js/stdlib/commit/a662fdb4749930cb56502414a391bb6ee3c85b8d) - **docs:** update related packages sections [(#17284)](https://github.com/stdlib-js/stdlib/pull/17284) _(by stdlib-bot)_
 -   [`5ba84ab`](https://github.com/stdlib-js/stdlib/commit/5ba84ab16f4569c2b04b4b78c226f117095b04e8) - **feat:** add `ndarray/tensor0d/complex128` _(by Athan Reines)_
 
 </details>
